@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Chihuahua", "weight": 2, "price": 3500, "description": "Mały, czujny pies o odważnym charakterze. Dobrze sprawdza się w mieszkaniu i mocno przywiązuje się do opiekuna." },
+  { "id": 2, "name": "Yorkshire Terrier", "weight": 3, "price": 4200, "description": "Niewielki, energiczny pies do towarzystwa. Jest ciekawski, bystry i lubi być blisko ludzi." },
+  { "id": 3, "name": "Pomeranian", "weight": 3, "price": 6000, "description": "Puszysty pies o żywym temperamencie. Mimo małych rozmiarów jest pewny siebie i bardzo czujny." },
+  { "id": 4, "name": "Shih Tzu", "weight": 5, "price": 4500, "description": "Spokojny pies do towarzystwa o łagodnym usposobieniu. Lubi kontakt z rodziną i dobrze czuje się w domu." },
+  { "id": 5, "name": "Jack Russell Terrier", "weight": 6, "price": 3800, "description": "Zwinny i bardzo energiczny terier. Potrzebuje dużo ruchu, zabawy i konsekwentnego prowadzenia." },
+  { "id": 6, "name": "Beagle", "weight": 10, "price": 4000, "description": "Towarzyski pies o świetnym węchu. Jest wesoły, aktywny i zwykle dobrze dogaduje się z rodziną." },
+  { "id": 7, "name": "Cocker Spaniel", "weight": 13, "price": 5000, "description": "Przyjazny pies o łagodnym charakterze. Lubi spacery, zabawę i bliski kontakt z opiekunem." },
+  { "id": 8, "name": "Border Collie", "weight": 18, "price": 5500, "description": "Bardzo inteligentny i pracowity pies. Potrzebuje codziennej aktywności umysłowej oraz fizycznej." },
+  { "id": 9, "name": "Buldog Francuski", "weight": 12, "price": 8000, "description": "Krępy, sympatyczny pies o pogodnym usposobieniu. Lubi towarzystwo ludzi i spokojniejszy tryb życia." },
+  { "id": 10, "name": "Sznaucer Miniaturowy", "weight": 8, "price": 4800, "description": "Czujny i inteligentny pies o zdecydowanym charakterze. Szybko się uczy i chętnie współpracuje." },
+  { "id": 11, "name": "Labrador Retriever", "weight": 30, "price": 5000, "description": "Przyjazny pies rodzinny o łagodnym temperamencie. Jest aktywny, cierpliwy i chętny do nauki." },
+  { "id": 12, "name": "Owczarek Niemiecki", "weight": 34, "price": 5500, "description": "Inteligentny i lojalny pies pracujący. Dobrze sprawdza się w szkoleniu i potrzebuje regularnego ruchu." },
+  { "id": 13, "name": "Golden Retriever", "weight": 30, "price": 6000, "description": "Łagodny, cierpliwy pies o przyjacielskim nastawieniu. Świetnie odnajduje się w rodzinie i lubi aktywność." },
+  { "id": 14, "name": "Husky Syberyjski", "weight": 23, "price": 4500, "description": "Energiczny pies zaprzęgowy o niezależnym charakterze. Potrzebuje dużo ruchu i codziennej aktywności." },
+  { "id": 15, "name": "Bernardyn", "weight": 70, "price": 7000, "description": "Duży, spokojny pies o przyjaznym usposobieniu. Jest opanowany, ale wymaga dużo miejsca." },
+  { "id": 16, "name": "Dog Niemiecki", "weight": 65, "price": 7500, "description": "Bardzo duży pies o łagodnym charakterze. Mimo imponujących rozmiarów bywa spokojny i przywiązany." },
+  { "id": 17, "name": "Rottweiler", "weight": 50, "price": 6500, "description": "Silny i pewny siebie pies stróżujący. Jest lojalny wobec rodziny i wymaga konsekwentnego wychowania." },
+  { "id": 18, "name": "Jamnik", "weight": 9, "price": 3200, "description": "Niski pies o wydłużonym ciele i żywym temperamencie. Jest ciekawski, odważny i bardzo uparty." },
+  { "id": 19, "name": "Pekińczyk", "weight": 5, "price": 4300, "description": "Mały pies o dostojnym zachowaniu. Bywa niezależny, ale tworzy silną więź ze swoim opiekunem." },
+  { "id": 20, "name": "Samoyed", "weight": 25, "price": 9000, "description": "Przyjazny pies o gęstej białej sierści. Jest energiczny, towarzyski i lubi spędzać czas z ludźmi." }
+]
